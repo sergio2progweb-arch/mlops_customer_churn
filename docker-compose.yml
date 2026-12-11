@@ -1,0 +1,18 @@
+
+services:
+  customer-churn-api:
+    build: .
+    container_name: customer-churn-api
+    ports:
+      - "8000:8000"
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow-server:5000
+      MODEL_URI: models:/m-09a25ac56a71476381de75fdba58e9fb
+    networks:
+      - mlflow-network
+    restart: unless-stopped
+
+networks:
+  mlflow-network:
+    external: true
+    name: mlflow_default

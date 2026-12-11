@@ -1,0 +1,41 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Modelos y resultados generados
+/models/
+artifacts/
+*.joblib
+*.pkl
+
+# Datos procesados
+data/processed/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Testing y cobertura
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Logs
+*.log
+
+# Cachés adicionales
+.ruff_cache/
